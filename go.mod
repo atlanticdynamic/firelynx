@@ -16,7 +16,7 @@ require (
 	github.com/robbyt/mcp-io v0.0.1
 	github.com/robbyt/protobaggins v0.2.0
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 	golang.org/x/net v0.65.0
 	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
